@@ -1,0 +1,176 @@
+# Project Structure and Code
+
+## caffelino_FullEnd-main/
+
+### server/
+
+#### index.js
+```javascript
+// ...existing code...
+```
+
+#### package.json
+```json
+{
+  "name": "caffelino",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    // ...dependencies...
+  }
+}
+```
+
+#### config/
+
+##### cloudinary.js
+```javascript
+// ...existing code...
+```
+
+#### controllers/
+
+##### admin.controller.js
+```javascript
+// ...existing code...
+```
+
+##### cafe.controller.js
+```javascript
+// ...existing code...
+```
+
+##### chat.controller.js
+```javascript
+// ...existing code...
+```
+
+##### user.controller.js
+```javascript
+// ...existing code...
+```
+
+#### middlewares/
+
+##### authCafe.js
+```javascript
+// ...existing code...
+```
+
+##### cafeApproved.js
+```javascript
+// ...existing code...
+```
+
+##### upload.js
+```javascript
+// ...existing code...
+```
+
+#### models/
+
+##### Cafe/
+
+###### Cafe_earning.js
+```javascript
+// ...existing code...
+```
+
+###### Cafe_login.js
+```javascript
+// ...existing code...
+```
+
+###### cafe_menu.js
+```javascript
+// ...existing code...
+```
+
+###### Cafe_orders.js
+```javascript
+// ...existing code...
+```
+
+###### Collection_cafe.js
+```javascript
+// ...existing code...
+```
+
+##### User/
+
+###### Chat.js
+```javascript
+// ...existing code...
+```
+
+###### groupadmin.js
+```javascript
+// ...existing code...
+```
+
+###### GroupbookingItem.js
+```javascript
+// ...existing code...
+```
+
+###### groupselectedcafe.js
+```javascript
+// ...existing code...
+```
+
+###### Individualbill.js
+```javascript
+// ...existing code...
+```
+
+###### message.js
+```javascript
+// ...existing code...
+```
+
+###### User.js
+```javascript
+// ...existing code...
+```
+
+###### userdetail.js
+```javascript
+// ...existing code...
+```
+
+###### VoteSchema.js
+```javascript
+// ...existing code...
+```
+
+#### routes/
+
+##### Admin.routes.js
+```javascript
+// ...existing code...
+```
+
+##### Cafe.routes.js
+```javascript
+// ...existing code...
+```
+
+##### Chat.route.js
+```javascript
+// ...existing code...
+```
+
+##### User.routes.js
+```javascript
+// ...existing code...
+```
+
+#### utils/
+
+##### uploadToCloudinary.js
+```javascript
+// ...existing code...
+```
